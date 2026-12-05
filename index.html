@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="/style/style.css" />
+    <title>Sports News</title>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <div class="navbar navbar-expand-xl header">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#home">
+          <img src="images/Sport News.png" alt="Sport News" />
+        </a>
+
+        <!-- Menu btn -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#sportsNavbar"
+          aria-controls="sportsNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links + Search -->
+        <div class="collapse navbar-collapse" id="sportsNavbar">
+          <ul class="navbar-nav mx-auto mb-3 mb-xl-0 gap-xl-3">
+            <li class="nav-item">
+              <a href="#home" class="nav-link active">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#category-section" class="nav-link">Category</a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#trending-news-section" class="nav-link"
+                >Trending News</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a href="#recent-news" class="nav-link">Recent News</a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#club-ranking" class="nav-link">Clubs Ranking</a>
+            </li>
+
+            <li class="nav-item">
+              <a href="#sports-article" class="nav-link">Sports Article</a>
+            </li>
+          </ul>
+
+          <!-- Search -->
+          <form class="search-button d-flex align-items-center" role="search">
+            <img src="images/Vector-search-bar-icon.png" alt="" />
+            <input type="search" placeholder="Search" aria-label="Search" />
+          </form>
+        </div>
+      </div>
+    </div>
+    <!--Hero-section & Today-->
+    <div class="hero" id="home">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <!-- Hero Content -->
+          <div class="hero-content col-12 col-xl-9">
+            <div class="hero-image">
+              <div class="basketball-bg-container">
+                <img
+                  class="basketball-bg"
+                  src="images/basketball_sport_icon_in_minimalist_3d_render_2 1.png"
+                  alt=""
+                />
+              </div>
+
+              <img
+                class="basketball-player"
+                src="images/basketball-player-action-sunset 1.png"
+                alt="Basketball player"
+              />
+            </div>
+
+            <div class="hero-text">
+              <h1>
+                Top<br />
+                Score To<br />
+                The Final Match
+              </h1>
+
+              <p>
+                The EuroLeague Finals Top Scorer is the individual award for the
+                player that gained the highest points in the EuroLeague Finals
+              </p>
+
+              <a href="#recent-news" class="btn btn-dark hero-button">
+                Continue Reading
+              </a>
+            </div>
+          </div>
+
+          <!-- Today News -->
+          <div class="today-news col-12 col-xl-3">
+            <h2>Today</h2>
+
+            <div class="today-card">
+              <img
+                src="images/beautiful-young-african-woman-sports-clothing-running-against-gray-background 1.png"
+                alt="Athlete running"
+              />
+
+              <div class="today-card-text">
+                <h3>Race98 - 03 June 2023</h3>
+                <p>6 hours ago</p>
+                <h4>INDYCAR Detroit: Dixon quickest in second practice</h4>
+              </div>
+            </div>
+
+            <div class="today-card">
+              <img
+                src="images/fastaccelerating-race-car-formula-one-racing-amid-sunset-generative-ai 1.png"
+                alt="Formula One racing car"
+              />
+
+              <div class="today-card-text">
+                <h3>Race98 - 03 June 2023</h3>
+                <p>8 hours ago</p>
+                <h4>Verstappen claims another victory</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Section -->
+    <div class="category-section container" id="category-section">
+      <h2>Category</h2>
+
+      <div class="category-list row g-3">
+        <div class="category-column col-6 col-lg-3">
+          <div class="category-card category-title football-title">
+            <h3>Football</h3>
+          </div>
+
+          <div class="category-card category-image football-image">
+            <img
+              src="images/soccer-ball-green-grass-soccer-field-generative-ai 1.png"
+              alt="Football"
+            />
+          </div>
+        </div>
+
+        <div class="category-column col-6 col-lg-3">
+          <div class="category-card category-image basketball-image">
+            <img
+              src="images/close-up-basketball-outdoors 1.png"
+              alt="Basketball"
+            />
+          </div>
+
+          <div class="category-card category-title basketball-title">
+            <h3>Basket<br />Ball</h3>
+          </div>
+        </div>
+
+        <div class="category-column col-6 col-lg-3">
+          <div class="category-card category-title car-title">
+            <h3>Car Sport</h3>
+          </div>
+
+          <div class="category-card category-image car-image">
+            <img src="images/sports-car-drifting.jpg" alt="Car Sport" />
+          </div>
+        </div>
+
+        <div class="category-column col-6 col-lg-3">
+          <div class="category-card category-image table-tennis-image">
+            <img
+              src="images/red-ping-pong-racket-sports-equipment 1.png"
+              alt="Table Tennis"
+            />
+          </div>
+          <div class="category-card category-title table-tennis-title">
+            <h3>Table<br />Tennis</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trending News Section -->
+    <section
+      class="trending-news-section container my-5"
+      id="trending-news-section"
+    >
+      <div class="row g-4 g-lg-0 align-items-stretch">
+        <!-- Trending News List -->
+        <div class="col-12 col-lg-6">
+          <div class="trending-list">
+            <h2>Trending News</h2>
+            <div class="trending-card">
+              <img src="images/race-hose 1.png" alt="Horse racing" />
+
+              <div class="trending-card-text">
+                <h4>Race98 - 03 June 2023</h4>
+                <h3>6-Year-Old Horse Dies at Belmont Park After Race Injury</h3>
+                <p>
+                  NEW YORK—A 6-year-old horse died after being injured in a race
+                  at Belmont Park ahead of next week's
+                </p>
+              </div>
+            </div>
+
+            <div class="trending-card">
+              <img
+                src="images/cyclist-leads-actionfront-view-man-riding-bicycle-racing-road 1.png"
+                alt="Cycling race"
+              />
+
+              <div class="trending-card-text">
+                <h4>Jony.Ls - 03 June 2023</h4>
+                <h3>Savilia Blunk Embraces Longer Season with World Cup</h3>
+                <p>
+                  Last year, Savilia Blunk took a more conservative approach to
+                  her first season as an Elite Class athlete.
+                </p>
+              </div>
+            </div>
+
+            <div class="trending-card">
+              <img
+                src="images/empty-boxing-arena-waiting-new-round-d-render-illustration 1.png"
+                alt="Boxing"
+              />
+
+              <div class="trending-card-text">
+                <h4>King.F - 03 June 2023</h4>
+                <h3>
+                  Ryan Garcia is fighting again, this time on social media
+                </h3>
+                <p>
+                  Boxing star Ryan Garcia and his promoter, Hall of Fame fighter
+                  Oscar De La Hoya, reignited their war of words.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cycling Banner -->
+        <div class="cycling-banner col-12 col-lg-6">
+          <img
+            src="images/sportsman-drinking-water-training-stationary-bike 1.png"
+            alt="Cycling members training"
+          />
+
+          <div class="cycling-banner-text">
+            <span>Cycling</span>
+            <p>Debits - 03 June 2023</p>
+            <h2>DISCOVER THE MEMBER BENEFITS OF USA CYCLING!</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Football Featured Section -->
+    <div class="football-featured-section container" id="football-featured">
+      <div class="football-featured-card">
+        <img
+          src="images/two-opposing-players-give-handshake-end-game 1.png"
+          alt="two opposing players give hand shake endgame"
+          class="football-featured-image img-fluid"
+        />
+
+        <div class="football-featured-overlay"></div>
+
+        <div
+          class="football-featured-content text-center text-lg-start align-items-center align-items-lg-start"
+        >
+          <span class="football-featured-category">Football</span>
+
+          <div class="football-featured-text">
+            <p>Agence France-Presse - 04 June 2023</p>
+
+            <h2>
+              LIONEL MESSI LEAVING LIGUE 1 TEAM PARIS SAINT-GERMAIN, CLUB
+              CONFIRMS
+            </h2>
+
+            <p class="football-featured-description">
+              The EuroLeague Finals Top Scorer is the individual award for the
+              player that gained the highest points in the EuroLeague Finals
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="football-featured-pagination d-flex align-items-center justify-content-end"
+      >
+        <button class="pagination-arrow" aria-label="Previous">&#8592;</button>
+
+        <button class="pagination-number active">1</button>
+        <button class="pagination-number">2</button>
+        <button class="pagination-number">3</button>
+        <button class="pagination-number">4</button>
+        <button class="pagination-arrow" aria-label="Next">&#8594;</button>
+      </div>
+    </div>
+    <!-- Recent News & Clubs Ranking Section -->
+    <section class="recent-clubs-section container my-5">
+      <div class="row g-4">
+        <!-- Recent News -->
+        <div class="recent-news col-12 col-xl-6" id="recent-news">
+          <h2>Recent News</h2>
+
+          <div class="recent-news-content row g-3">
+            <!-- Featured News Card -->
+            <div class="col-12 col-md-6">
+              <div class="recent-featured-card">
+                <img
+                  src="images/recent-new/karate-fighters 1.png"
+                  alt="Taekwondo fighter"
+                />
+
+                <div class="recent-featured-overlay">
+                  <span>Day 5 Highlights</span>
+                  <h3>Baku 2023 World Taekwondo Championships</h3>
+                </div>
+              </div>
+            </div>
+
+            <!-- Recent News List -->
+            <div class="col-12 col-md-6">
+              <div class="recent-news-list">
+                <div class="recent-news-item">
+                  <img
+                    src="images/recent-new/Image-polar.png"
+                    alt="Taekwondo"
+                  />
+
+                  <div class="recent-news-item-text">
+                    <p>#Pollar. 87 - 12 July 2023</p>
+                    <h3>Baku 2023 Taekwondo Championships</h3>
+                  </div>
+                </div>
+
+                <div class="recent-news-item">
+                  <img src="images/recent-new/Image-goft.png" alt="Golf" />
+
+                  <div class="recent-news-item-text">
+                    <p>#Goft. Toni - 20 July 2023</p>
+                    <h3>Open Championship Royal Liverpool Golf</h3>
+                  </div>
+                </div>
+
+                <div class="recent-news-item">
+                  <img
+                    src="images/recent-new/Image-cricket.png"
+                    alt="Cricket"
+                  />
+
+                  <div class="recent-news-item-text">
+                    <p>#Cricket. Toni - 27 July 2023</p>
+                    <h3>Ireland Tour of England Test 2023</h3>
+                  </div>
+                </div>
+
+                <button class="recent-news-more">More →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clubs Ranking -->
+        <div class="clubs-ranking col-12 col-xl-6" id="club-ranking">
+          <h2>Clubs Ranking</h2>
+
+          <div class="clubs-ranking-table">
+            <table>
+              <thead>
+                <tr>
+                  <th class="club-column">Club</th>
+                  <th>GP</th>
+                  <th>W</th>
+                  <th>D</th>
+                  <th>L</th>
+                  <th>F</th>
+                  <th>A</th>
+                  <th>GD</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td class="club-name">
+                    <span class="club-rank">1</span>
+                    <img
+                      src="images/club-ranking/manchaster-city.png"
+                      alt="Manchester City"
+                      class="club-crest"
+                    />
+                    <span>Manchester City</span>
+                  </td>
+                  <td>38</td>
+                  <td>29</td>
+                  <td>6</td>
+                  <td>3</td>
+                  <td>99</td>
+                  <td>26</td>
+                  <td>73</td>
+                </tr>
+
+                <tr>
+                  <td class="club-name">
+                    <span class="club-rank">2</span>
+                    <img
+                      src="images/club-ranking/liver-pool.png"
+                      alt="Liverpool"
+                      class="club-crest"
+                    />
+                    <span>Liverpool</span>
+                  </td>
+                  <td>38</td>
+                  <td>28</td>
+                  <td>8</td>
+                  <td>2</td>
+                  <td>94</td>
+                  <td>26</td>
+                  <td>68</td>
+                </tr>
+
+                <tr>
+                  <td class="club-name">
+                    <span class="club-rank">3</span>
+                    <img
+                      src="images/club-ranking/chelesa.png"
+                      alt="Chelsea"
+                      class="club-crest"
+                    />
+                    <span>Chelsea</span>
+                  </td>
+                  <td>38</td>
+                  <td>21</td>
+                  <td>11</td>
+                  <td>6</td>
+                  <td>76</td>
+                  <td>33</td>
+                  <td>43</td>
+                </tr>
+
+                <tr>
+                  <td class="club-name">
+                    <span class="club-rank">4</span>
+                    <img
+                      src="images/club-ranking/tottenham.png"
+                      alt="Tottenham"
+                      class="club-crest"
+                    />
+                    <span>Tottenham Hotspur</span>
+                  </td>
+                  <td>38</td>
+                  <td>22</td>
+                  <td>5</td>
+                  <td>11</td>
+                  <td>69</td>
+                  <td>40</td>
+                  <td>29</td>
+                </tr>
+
+                <tr>
+                  <td class="club-name">
+                    <span class="club-rank">5</span>
+                    <img
+                      src="images/club-ranking/arsenal.png"
+                      alt="Arsenal"
+                      class="club-crest"
+                    />
+                    <span>Arsenal</span>
+                  </td>
+                  <td>38</td>
+                  <td>22</td>
+                  <td>3</td>
+                  <td>13</td>
+                  <td>61</td>
+                  <td>48</td>
+                  <td>13</td>
+                </tr>
+
+                <tr>
+                  <td class="club-name">
+                    <span class="club-rank">6</span>
+                    <img
+                      src="images/club-ranking/manchester-united.png"
+                      alt="Manchester United"
+                      class="club-crest"
+                    />
+                    <span>Manchester United</span>
+                  </td>
+                  <td>38</td>
+                  <td>16</td>
+                  <td>10</td>
+                  <td>12</td>
+                  <td>57</td>
+                  <td>57</td>
+                  <td>0</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Sports Article Section -->
+    <div class="sports-article-section container" id="sports-article">
+      <h2>Sports Article</h2>
+
+      <div class="sports-article-grid row g-4">
+        <!-- Article 1 -->
+        <article class="sports-article-card col-12 col-md-6 col-lg-4">
+          <div class="sports-article-image">
+            <img
+              src="images/basketball-equipment 1.png"
+              alt="Basketball and black sneakers"
+            />
+            <span class="article-category">Basketball</span>
+          </div>
+
+          <div class="article-author">
+            <img src="images/jackwill.png" alt="Jake Will" />
+            <span>Jake Will.</span>
+          </div>
+
+          <p class="article-date">04 June 2023</p>
+
+          <h3>
+            5 Exercises Basketball Players Should Be Using To Develop Strength
+          </h3>
+
+          <p class="article-description">
+            This article was written by Jake Willhoite from Healthlisted.com
+            Strength in basketball isn’t all about a massive body mass or ripped
+            muscles.
+          </p>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="sports-article-card col-12 col-md-6 col-lg-4">
+          <div class="sports-article-image">
+            <img
+              src="images/hockey-players 1.png"
+              alt="Ice hockey player skating toward the net"
+            />
+            <span class="article-category">Hockey</span>
+          </div>
+
+          <div class="article-author">
+            <img src="images/foxi.png" alt="Foxi Zacon" />
+            <span>Foxi.zacon</span>
+          </div>
+
+          <p class="article-date">03 June 2023</p>
+
+          <h3>
+            Golden Knights out to fulfill owner's quest to win Stanley Cup in
+            6th year
+          </h3>
+
+          <p class="article-description">
+            The Vegas Golden Knights will play the Florida Panthers in the
+            Stanley Cup Final beginning Saturday.
+          </p>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="sports-article-card col-12 col-md-6 col-lg-4">
+          <div class="sports-article-image">
+            <img
+              src="images/three-white-shuttlecocks-badminton-racquet 1.png"
+              alt="Badminton shuttlecocks and racket"
+            />
+            <span class="article-category">Badminton</span>
+          </div>
+
+          <div class="article-author">
+            <img src="images/bong.png" alt="Bong Lozada" />
+            <span>Bong Lozada</span>
+          </div>
+
+          <p class="article-date">01 June 2023</p>
+
+          <h3>‘Outdoor’ Badminton Gets Support From Local Federation</h3>
+
+          <p class="article-description">
+            The Badminton World Federation is developing Air Badminton and the
+            country’s governing body, Philippine Badminton Association.
+          </p>
+        </article>
+      </div>
+
+      <!-- Carousel Navigation -->
+      <div class="sports-article-pagination">
+        <button class="article-arrow previous" disabled aria-label="Previous">
+          &#8592;
+        </button>
+
+        <button class="article-arrow next" aria-label="Next">&#8594;</button>
+      </div>
+    </div>
+
+    <!-- Newsletter Section -->
+    <div class="newsletter-section container">
+      <div class="newsletter-banner row g-0 align-items-center">
+        <!-- Left Content -->
+        <div class="newsletter-content col-12 col-lg-6">
+          <h2 class="display-6">
+            NEWSLETTER
+            <span>SUBSCRIPTION</span>
+          </h2>
+
+          <form class="newsletter-form">
+            <input
+              type="email"
+              placeholder="shovon.khan0099@gmail.com"
+              aria-label="Email address"
+              required
+            />
+            <button type="submit" aria-label="Subscribe">&#8599;</button>
+          </form>
+        </div>
+
+        <!-- Right Image -->
+        <div class="newsletter-image col-12 col-lg-6">
+          <img class="newsletter-spiral" src="images/vector-spirl.png" alt="" />
+
+          <img
+            class="newsletter-player"
+            src="images/american-football-player-posing-with-ball-white 1.png"
+            alt="American football player preparing to throw"
+          />
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div
+        class="newsletter-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-4"
+      >
+        <div class="social-links">
+          <a href="#" aria-label="Facebook" class="social-icon">
+            <span class="facebook-icon">f</span>
+          </a>
+
+          <a href="#" aria-label="Instagram" class="social-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="18" cy="6" r="1"></circle>
+            </svg>
+          </a>
+
+          <a href="#" aria-label="Twitter" class="social-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M22 5.9a8.2 8.2 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8.3 8.3 0 0 1-2.7 1 4.1 4.1 0 0 0-7 3.7 11.7 11.7 0 0 1-8.5-4.3 4.1 4.1 0 0 0 1.3 5.5 4 4 0 0 1-1.9-.5v.1a4.1 4.1 0 0 0 3.3 4 4.2 4.2 0 0 1-1.9.1 4.1 4.1 0 0 0 3.8 2.8A8.3 8.3 0 0 1 2 18.4a11.7 11.7 0 0 0 17.9-9.9v-.5A8.3 8.3 0 0 0 22 5.9z"
+              ></path>
+            </svg>
+          </a>
+        </div>
+
+        <div class="newsletter-pagination">
+          <button class="newsletter-page-arrow" disabled aria-label="Previous">
+            &#8592;
+          </button>
+          <button class="newsletter-page-number active">1</button>
+          <button class="newsletter-page-number">2</button>
+          <button class="newsletter-page-number">3</button>
+          <button class="newsletter-page-number">4</button>
+          <button class="newsletter-page-arrow next" aria-label="Next">
+            &#8594;
+          </button>
+        </div>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
