@@ -26,11 +26,6 @@ body {
   background-color: #fff;
 }
 
-.logo img {
-  display: block;
-  width: 150px;
-  max-width: 100%;
-}
 .header .navbar-brand img {
   display: block;
   width: 150px;
