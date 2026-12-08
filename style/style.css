@@ -1307,3 +1307,36 @@ body {
 .news-card-link span {
   text-decoration: none !important;
 }
+
+/* ================= SPORTS ARTICLE LINKS ================= */
+
+.sports-article-link {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.sports-article-link:hover {
+  color: inherit;
+}
+
+.sports-article-card {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.sports-article-card:hover {
+  transform: translateY(-5px);
+}
+
+.sports-article-link h3 {
+  color: #262626;
+  transition: color 0.2s ease;
+}
+
+.sports-article-link:hover h3 {
+  color: #687585;
+}
