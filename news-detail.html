@@ -18,7 +18,6 @@
   </head>
 
   <body>
-    <!-- Header -->
     <div class="navbar navbar-expand-xl header">
       <div class="container-fluid">
         <a class="navbar-brand" href="index.html">
@@ -42,29 +41,24 @@
             <li class="nav-item">
               <a href="index.html" class="nav-link">Home</a>
             </li>
-
             <li class="nav-item">
               <a href="index.html#category-section" class="nav-link"
                 >Category</a
               >
             </li>
-
             <li class="nav-item">
               <a href="news.html" class="nav-link active">News</a>
             </li>
-
             <li class="nav-item">
               <a href="clubs.html" class="nav-link">Clubs</a>
             </li>
-
             <li class="nav-item">
-              <a href="index.html#sports-article" class="nav-link"
-                >Sports Article</a
-              >
+              <a href="index.html#sports-article" class="nav-link">
+                Sports Article
+              </a>
             </li>
           </ul>
 
-          <!-- Search -->
           <form class="search-button d-flex align-items-center" role="search">
             <img src="images/Vector-search-bar-icon.png" alt="" />
             <input type="search" placeholder="Search" aria-label="Search" />
@@ -73,107 +67,129 @@
       </div>
     </div>
 
-    <!-- Article Details -->
-
-    <!-- Article Details -->
     <main class="article-detail-section py-5">
       <div class="container">
-        <!-- Article Heading -->
-        <div class="article-heading col-12 col-lg-9 mx-auto mb-4">
-          <div class="article-meta">
-            <span id="article-category">HORSE RACING</span>
-            <span class="meta-dot">•</span>
-            <span id="article-date">JUNE 10, 2026</span>
-          </div>
+        <div class="row g-4 align-items-start">
+          <div class="col-12 col-lg-8 article-main-column">
+            <div class="article-heading">
+              <span id="article-source" class="article-source">
+                TRENDING NEWS
+              </span>
 
-          <h1 id="article-title">
-            6-Year-Old Horse Dies at Belmont Park After Race Injury
-          </h1>
-
-          <p class="article-author">By Sports News Team</p>
-        </div>
-
-        <!-- Main Article Image -->
-        <div class="article-main-image col-12 col-lg-9 col-xl-8 mx-auto mb-4">
-          <img
-            id="article-image"
-            src="images/race-hose 1.png"
-            class="img-fluid w-100"
-            alt="Sports news article image"
-          />
-        </div>
-
-        <!-- Article Content -->
-        <article class="article-content col-12 col-lg-9 mx-auto">
-          <h2>Article Overview</h2>
-
-          <div id="article-body">
-            <p>
-              The sports world continues to follow important developments and
-              stories from different competitions. This report brings readers
-              the latest information about the event.
-            </p>
-            <p>
-              Follow Sports News for updates, highlights and important
-              developments from the world of sports.
-            </p>
-          </div>
-        </article>
-
-        <!-- Likes and Comments Count -->
-        <div class="article-engagement col-12 col-lg-9 mx-auto">
-          <button type="button" class="engagement-button" id="like-button">
-            <i class="bi bi-heart"></i>
-            <span id="like-count">120</span> Likes
-          </button>
-
-          <a href="#comments-section" class="engagement-button">
-            <i class="bi bi-chat"></i>
-            <span id="comment-count">35</span> Comments
-          </a>
-        </div>
-
-        <!-- Comments Section -->
-        <section
-          class="comments-section col-12 col-lg-9 mx-auto"
-          id="comments-section"
-        >
-          <h2>Comments</h2>
-
-          <form id="comment-form" class="comment-form">
-            <textarea
-              id="comment-input"
-              class="form-control"
-              placeholder="Write your comment..."
-              rows="3"
-              required
-            ></textarea>
-
-            <button type="submit" class="comment-submit-button">
-              Post Comment
-            </button>
-          </form>
-
-          <div id="comments-list" class="comments-list">
-            <div class="comment-item">
-              <div class="comment-avatar">A</div>
-              <div class="comment-details">
-                <h5>Ahmed</h5>
-                <p>Thank you for sharing this update.</p>
+              <div class="article-meta">
+                <span id="article-category">HORSE RACING</span>
+                <span class="meta-dot">•</span>
+                <span id="article-date">JUNE 10, 2026</span>
               </div>
+
+              <h1 id="article-title">
+                6-Year-Old Horse Dies at Belmont Park After Race Injury
+              </h1>
+
+              <p class="article-author">By Sports News Team</p>
             </div>
 
-            <div class="comment-item">
-              <div class="comment-avatar">S</div>
-              <div class="comment-details">
-                <h5>Sports Fan</h5>
-                <p>Looking forward to more sports news.</p>
-              </div>
+            <div class="article-main-image">
+              <img
+                id="article-image"
+                src="images/race-hose 1.png"
+                class="img-fluid w-100"
+                alt="Sports news article image"
+              />
             </div>
-          </div>
-        </section>
 
-        <!-- Related News -->
+            <article class="article-content">
+              <h2>Article Overview</h2>
+
+              <div id="article-body">
+                <p>
+                  The sports world continues to follow important developments
+                  and stories from different competitions. This report brings
+                  readers the latest information about the event.
+                </p>
+
+                <p>
+                  Follow Sports News for updates, highlights and important
+                  developments from the world of sports.
+                </p>
+              </div>
+            </article>
+
+            <div class="article-engagement">
+              <button type="button" class="engagement-button" id="like-button">
+                <i class="bi bi-heart"></i>
+                <span id="like-count">120</span> Likes
+              </button>
+
+              <a href="#comments-section" class="engagement-button">
+                <i class="bi bi-chat"></i>
+                <span id="comment-count">35</span> Comments
+              </a>
+            </div>
+
+            <section class="comments-section" id="comments-section">
+              <h2>Comments</h2>
+
+              <form id="comment-form" class="comment-form">
+                <textarea
+                  id="comment-input"
+                  class="form-control"
+                  placeholder="Write your comment..."
+                  rows="3"
+                  required
+                ></textarea>
+
+                <button type="submit" class="comment-submit-button">
+                  Post Comment
+                </button>
+              </form>
+
+              <div id="comments-list" class="comments-list"></div>
+            </section>
+          </div>
+
+          <aside class="col-12 col-lg-4 recent-news-sidebar">
+            <h2 class="sidebar-title">Recent News</h2>
+
+            <div class="sidebar-news-list">
+              <a href="news-detail.html?id=taekwondo" class="sidebar-news-card">
+                <img
+                  src="images/recent-new/karate-fighters 1.png"
+                  alt="Taekwondo"
+                />
+                <div class="sidebar-news-info">
+                  <span>TAEKWONDO</span>
+                  <h3>Baku 2023 World Taekwondo Championships</h3>
+                </div>
+              </a>
+
+              <a href="news-detail.html?id=sports" class="sidebar-news-card">
+                <img src="images/recent-new/Image-polar.png" alt="Sports" />
+                <div class="sidebar-news-info">
+                  <span>SPORTS</span>
+                  <h3>Latest Updates from the World of Sports</h3>
+                </div>
+              </a>
+
+              <a href="news-detail.html?id=golf" class="sidebar-news-card">
+                <img src="images/recent-new/Image-goft.png" alt="Golf" />
+                <div class="sidebar-news-info">
+                  <span>GOLF</span>
+                  <h3>Latest Golf News and Updates</h3>
+                </div>
+              </a>
+
+              <a href="news-detail.html?id=cricket" class="sidebar-news-card">
+                <img src="images/recent-new/Image-cricket.png" alt="Cricket" />
+                <div class="sidebar-news-info">
+                  <span>CRICKET</span>
+                  <h3>Latest Cricket News and Updates</h3>
+                </div>
+              </a>
+            </div>
+          </aside>
+        </div>
+
         <section class="related-news-section">
           <div class="section-heading">
             <h2>Related News</h2>
@@ -232,17 +248,15 @@
       </div>
     </main>
 
-    <!-- Newsletter Section -->
     <div class="newsletter-section container">
       <div class="newsletter-banner row g-0 align-items-center">
-        <!-- Left Content -->
         <div class="newsletter-content col-12 col-lg-6">
           <h2 class="display-6">
             NEWSLETTER
             <span>SUBSCRIPTION</span>
           </h2>
 
-          <form class="newsletter-form">
+          <form class="newsletter-form" id="newsletter-form">
             <input
               type="email"
               placeholder="shovon.khan0099@gmail.com"
@@ -253,10 +267,8 @@
           </form>
         </div>
 
-        <!-- Right Image -->
         <div class="newsletter-image col-12 col-lg-6">
           <img class="newsletter-spiral" src="images/vector-spirl.png" alt="" />
-
           <img
             class="newsletter-player"
             src="images/american-football-player-posing-with-ball-white 1.png"
@@ -265,7 +277,6 @@
         </div>
       </div>
 
-      <!-- Bottom Bar -->
       <div
         class="newsletter-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-4"
       >
@@ -307,163 +318,6 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
-
-    <script>
-      // Sample article data. Later this can come from the backend/API.
-      const newsData = {
-        trending: {
-          category: "HORSE RACING",
-          date: "JUNE 10, 2026",
-          title: "6-Year-Old Horse Dies at Belmont Park After Race Injury",
-          image: "images/race-hose 1.png",
-          likes: 120,
-          comments: 35,
-          paragraphs: [
-            "A horse racing story has drawn attention from the sports community following an incident at Belmont Park. The news has raised concern among racing fans and those who follow the sport.",
-            "Horse racing events require careful attention to the safety and well-being of the animals. Updates about the incident and any official findings remain important for the racing community.",
-            "Stay connected with Sports News for further updates and the latest developments from the world of horse racing.",
-          ],
-        },
-        taekwondo: {
-          category: "TAEKWONDO",
-          date: "JUNE 10, 2026",
-          title: "Baku 2023 World Taekwondo Championships",
-          image: "images/recent-new/karate-fighters 1.png",
-          likes: 120,
-          comments: 35,
-          paragraphs: [
-            "The World Taekwondo Championships bring together talented athletes from around the world to compete at the highest level.",
-            "The competition features exciting matches, impressive techniques and strong performances from participating teams.",
-            "Follow the latest Taekwondo news, results and highlights with Sports News.",
-          ],
-        },
-        sports: {
-          category: "SPORTS",
-          date: "JUNE 09, 2026",
-          title: "Latest Updates from the World of Sports",
-          image: "images/recent-new/Image-polar.png",
-          likes: 120,
-          comments: 35,
-          paragraphs: [
-            "The world of sports continues to deliver exciting stories, performances and developments across different competitions.",
-            "From major tournaments to individual achievements, fans have plenty to follow throughout the sporting calendar.",
-            "Keep visiting Sports News for the latest headlines and updates.",
-          ],
-        },
-        golf: {
-          category: "GOLF",
-          date: "JUNE 08, 2026",
-          title: "Latest Golf News and Updates",
-          image: "images/recent-new/Image-goft.png",
-          likes: 120,
-          comments: 35,
-          paragraphs: [
-            "Golf fans continue to follow tournaments, player performances and important developments from around the world.",
-            "Every competition brings new challenges and opportunities for players to make their mark.",
-            "Read more golf updates and sports coverage on Sports News.",
-          ],
-        },
-        cricket: {
-          category: "CRICKET",
-          date: "JUNE 07, 2026",
-          title: "Latest Cricket News and Updates",
-          image: "images/recent-new/Image-cricket.png",
-          likes: 120,
-          comments: 35,
-          paragraphs: [
-            "Cricket remains one of the most followed sports, with fans keeping a close eye on matches, teams and player performances.",
-            "From international fixtures to exciting individual performances, there is always something happening in the cricket world.",
-            "Stay updated with the latest cricket news and match coverage on Sports News.",
-          ],
-        },
-      };
-
-      const params = new URLSearchParams(window.location.search);
-      const articleId = params.get("id") || "trending";
-      const article = newsData[articleId] || newsData.trending;
-
-      document.title = article.title + " | Sports News";
-      document.getElementById("article-category").textContent =
-        article.category;
-      document.getElementById("article-date").textContent = article.date;
-      document.getElementById("article-title").textContent = article.title;
-
-      const articleImage = document.getElementById("article-image");
-      articleImage.src = article.image;
-      articleImage.alt = article.title;
-
-      document.getElementById("article-body").innerHTML = article.paragraphs
-        .map((paragraph) => `<p>${paragraph}</p>`)
-        .join("");
-
-      // Demo like button (not saved to a database).
-      let likeCount = article.likes;
-      let liked = false;
-
-      const likeButton = document.getElementById("like-button");
-      const likeCountElement = document.getElementById("like-count");
-
-      likeCountElement.textContent = likeCount;
-
-      likeButton.addEventListener("click", () => {
-        liked = !liked;
-        likeCount += liked ? 1 : -1;
-        likeCountElement.textContent = likeCount;
-
-        likeButton.classList.toggle("liked", liked);
-        likeButton.querySelector("i").className = liked
-          ? "bi bi-heart-fill"
-          : "bi bi-heart";
-      });
-
-      // Demo comments (visible in this browser session only).
-      let commentCount = article.comments;
-      const commentCountElement = document.getElementById("comment-count");
-      const commentForm = document.getElementById("comment-form");
-      const commentInput = document.getElementById("comment-input");
-      const commentsList = document.getElementById("comments-list");
-
-      commentCountElement.textContent = commentCount;
-
-      commentForm.addEventListener("submit", (event) => {
-        event.preventDefault();
-
-        const message = commentInput.value.trim();
-        if (!message) return;
-
-        const commentItem = document.createElement("div");
-        commentItem.className = "comment-item";
-
-        const avatar = document.createElement("div");
-        avatar.className = "comment-avatar";
-        avatar.textContent = "Y";
-
-        const details = document.createElement("div");
-        details.className = "comment-details";
-
-        const name = document.createElement("h5");
-        name.textContent = "You";
-
-        const paragraph = document.createElement("p");
-        paragraph.textContent = message;
-
-        details.append(name, paragraph);
-        commentItem.append(avatar, details);
-        commentsList.prepend(commentItem);
-
-        commentCount++;
-        commentCountElement.textContent = commentCount;
-        commentInput.value = "";
-      });
-
-      // Newsletter demo form.
-      document
-        .getElementById("newsletter-form")
-        .addEventListener("submit", (event) => {
-          event.preventDefault();
-          alert("Thank you for subscribing!");
-          event.target.reset();
-        });
-    </script>
+    <script src="js/news-detail.js"></script>
   </body>
 </html>
