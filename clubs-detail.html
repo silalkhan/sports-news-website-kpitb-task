@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Club Details | Sports News</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="stylesheet" href="style/clubs-detail.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <div class="navbar navbar-expand-xl header">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/Sport News.png" alt="Sport News" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#sportsNavbar"
+          aria-controls="sportsNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="sportsNavbar">
+          <ul class="navbar-nav mx-auto mb-3 mb-xl-0 gap-xl-3">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="index.html#category-section" class="nav-link"
+                >Category</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="news.html" class="nav-link">News</a>
+            </li>
+            <li class="nav-item">
+              <a href="clubs.html" class="nav-link active">Clubs</a>
+            </li>
+            <li class="nav-item">
+              <a href="index.html#sports-article" class="nav-link">
+                Sports Article
+              </a>
+            </li>
+          </ul>
+
+          <form class="search-button d-flex align-items-center" role="search">
+            <img src="images/Vector-search-bar-icon.png" alt="" />
+            <input type="search" placeholder="Search" aria-label="Search" />
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <main class="club-detail-page">
+      <!-- Hero Section -->
+      <section class="club-hero">
+        <div class="club-hero-overlay"></div>
+
+        <div class="container club-hero-content">
+          <a href="clubs.html" class="back-to-clubs">
+            <span>←</span> Back to Clubs
+          </a>
+
+          <div class="club-hero-info">
+            <div class="club-hero-logo">
+              <img id="club-logo" src="" alt="Club logo" />
+            </div>
+
+            <div class="club-hero-text">
+              <span class="club-league-label">PREMIER LEAGUE</span>
+              <h1 id="club-name">Manchester City</h1>
+              <p id="club-location">Manchester, England</p>
+
+              <div class="club-hero-meta">
+                <span id="club-founded">Founded: 1880</span>
+                <span class="meta-divider"></span>
+                <span id="club-stadium">Etihad Stadium</span>
+              </div>
+
+              <a
+                id="club-website"
+                class="club-official-link"
+                href="https://www.mancity.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Visit Official Website ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Content -->
+      <section class="container club-detail-content">
+        <!-- Introduction -->
+        <section class="club-detail-section">
+          <div class="section-heading">
+            <span>01 — CLUB INTRODUCTION</span>
+            <h2>About the Club</h2>
+          </div>
+
+          <div class="club-intro-box">
+            <div class="club-intro-main">
+              <p id="club-introduction"></p>
+            </div>
+
+            <div class="club-info-list">
+              <div class="club-info-item">
+                <span>Founded</span>
+                <strong id="info-founded">1880</strong>
+              </div>
+              <div class="club-info-item">
+                <span>Location</span>
+                <strong id="info-location">Manchester, England</strong>
+              </div>
+              <div class="club-info-item">
+                <span>Home Stadium</span>
+                <strong id="info-stadium">Etihad Stadium</strong>
+              </div>
+              <div class="club-info-item">
+                <span>Competition</span>
+                <strong>Premier League</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="club-detail-section">
+          <div class="section-heading">
+            <span>02 — CLUB STATISTICS</span>
+            <h2>Season Performance</h2>
+            <p>League statistics from the ranking table.</p>
+          </div>
+
+          <div class="club-stats-grid">
+            <div class="club-stat-card">
+              <strong id="stat-gp">38</strong>
+              <span>GP</span>
+              <small>Games Played</small>
+            </div>
+
+            <div class="club-stat-card">
+              <strong id="stat-wins">29</strong>
+              <span>W</span>
+              <small>Wins</small>
+            </div>
+
+            <div class="club-stat-card">
+              <strong id="stat-draws">6</strong>
+              <span>D</span>
+              <small>Draws</small>
+            </div>
+
+            <div class="club-stat-card">
+              <strong id="stat-losses">3</strong>
+              <span>L</span>
+              <small>Losses</small>
+            </div>
+
+            <div class="club-stat-card">
+              <strong id="stat-for">99</strong>
+              <span>F</span>
+              <small>Goals For</small>
+            </div>
+
+            <div class="club-stat-card">
+              <strong id="stat-against">26</strong>
+              <span>A</span>
+              <small>Goals Against</small>
+            </div>
+
+            <div class="club-stat-card highlight-stat">
+              <strong id="stat-gd">+73</strong>
+              <span>GD</span>
+              <small>Goal Difference</small>
+            </div>
+
+            <div class="club-stat-card highlight-stat">
+              <strong id="stat-points">93</strong>
+              <span>PTS</span>
+              <small>Points</small>
+            </div>
+          </div>
+        </section>
+
+        <!-- Trophies -->
+        <section class="club-detail-section">
+          <div class="section-heading">
+            <span>03 — TROPHIES & ACHIEVEMENTS</span>
+            <h2>Honours & Achievements</h2>
+            <p>A selection of the club's major honours.</p>
+          </div>
+
+          <div class="trophies-grid" id="trophies-container"></div>
+        </section>
+
+        <!-- Ranking -->
+        <section class="club-detail-section ranking-detail-section">
+          <div class="section-heading">
+            <span>04 — CURRENT RANKING</span>
+            <h2>League Position</h2>
+          </div>
+
+          <div class="club-ranking-card">
+            <div class="ranking-position">
+              <span>POSITION</span>
+              <strong id="ranking-position">#1</strong>
+            </div>
+
+            <div class="ranking-club">
+              <img id="ranking-logo" src="" alt="Club logo" />
+              <div>
+                <h3 id="ranking-club-name">Manchester City</h3>
+                <p>Premier League</p>
+              </div>
+            </div>
+
+            <div class="ranking-points">
+              <strong id="ranking-points">93</strong>
+              <span>POINTS</span>
+            </div>
+          </div>
+
+          <p class="ranking-note">
+            Note: These figures are based on the sample ranking table currently
+            used on this website. They are not live league standings.
+          </p>
+        </section>
+
+        <div class="club-detail-bottom-link">
+          <a href="clubs.html">← Explore All Clubs</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Newsletter Section -->
+    <div class="newsletter-section container">
+      <div class="newsletter-banner row g-0 align-items-center">
+        <div class="newsletter-content col-12 col-lg-6">
+          <h2 class="display-6">
+            NEWSLETTER
+            <span>SUBSCRIPTION</span>
+          </h2>
+
+          <form class="newsletter-form">
+            <input
+              type="email"
+              placeholder="shovon.khan0099@gmail.com"
+              aria-label="Email address"
+              required
+            />
+            <button type="submit" aria-label="Subscribe">&#8599;</button>
+          </form>
+        </div>
+
+        <div class="newsletter-image col-12 col-lg-6">
+          <img class="newsletter-spiral" src="images/vector-spirl.png" alt="" />
+          <img
+            class="newsletter-player"
+            src="images/american-football-player-posing-with-ball-white 1.png"
+            alt="American football player preparing to throw"
+          />
+        </div>
+      </div>
+
+      <div
+        class="newsletter-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-4"
+      >
+        <div class="social-links">
+          <a href="#" aria-label="Facebook" class="social-icon">
+            <span class="facebook-icon">f</span>
+          </a>
+
+          <a href="#" aria-label="Instagram" class="social-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="18" cy="6" r="1"></circle>
+            </svg>
+          </a>
+
+          <a href="#" aria-label="Twitter" class="social-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M22 5.9a8.2 8.2 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8.3 8.3 0 0 1-2.7 1 4.1 4.1 0 0 0-7 3.7 11.7 11.7 0 0 1-8.5-4.3 4.1 4.1 0 0 0 1.3 5.5 4 4 0 0 1-1.9-.5v.1a4.1 4.1 0 0 0 3.3 4 4.2 4.2 0 0 1-1.9.1 4.1 4.1 0 0 0 3.8 2.8A8.3 8.3 0 0 1 2 18.4a11.7 11.7 0 0 0 17.9-9.9v-.5A8.3 8.3 0 0 0 22 5.9z"
+              ></path>
+            </svg>
+          </a>
+        </div>
+
+        <div class="newsletter-pagination">
+          <button class="newsletter-page-arrow" disabled aria-label="Previous">
+            &#8592;
+          </button>
+          <button class="newsletter-page-number active">1</button>
+          <button class="newsletter-page-number">2</button>
+          <button class="newsletter-page-number">3</button>
+          <button class="newsletter-page-number">4</button>
+          <button class="newsletter-page-arrow next" aria-label="Next">
+            &#8594;
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/clubs-detail.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

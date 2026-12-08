@@ -1,0 +1,833 @@
+.club-detail-page {
+  width: 100%;
+  background-color: #f9fafc;
+}
+
+/* Hero */
+
+.club-hero {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(20, 24, 30, 0.97), rgba(20, 24, 30, 0.78)),
+    var(--club-hero-image) center/cover no-repeat;
+  color: #fff;
+}
+
+.club-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.25), transparent);
+}
+
+.club-hero-content {
+  position: relative;
+  z-index: 1;
+  padding-top: 45px;
+  padding-bottom: 55px;
+}
+
+.back-to-clubs {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 48px;
+  color: #d4d7dc;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.back-to-clubs:hover {
+  color: #fff;
+}
+
+.back-to-clubs span {
+  font-size: 20px;
+}
+
+.club-hero-info {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.club-hero-logo {
+  width: 125px;
+  height: 125px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 8px;
+}
+
+.club-hero-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.club-league-label {
+  color: #c3ccd5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.club-hero-text h1 {
+  margin: 9px 0 5px;
+  color: #fff;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 800;
+}
+
+.club-hero-text > p {
+  margin: 0 0 15px;
+  color: #d0d4d9;
+  font-size: 15px;
+}
+
+.club-hero-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+  color: #c3cbd3;
+  font-size: 12px;
+}
+
+.meta-divider {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #aab3bd;
+}
+
+.club-official-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid #aeb7c1;
+  padding-bottom: 4px;
+}
+
+.club-official-link:hover {
+  color: #d5dce4;
+}
+
+/* Main Content */
+
+.club-detail-content {
+  padding-top: 75px;
+  padding-bottom: 80px;
+}
+
+.club-detail-section {
+  margin-bottom: 75px;
+}
+
+.section-heading {
+  margin-bottom: 28px;
+}
+
+.section-heading > span {
+  color: #777;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.section-heading h2 {
+  margin: 9px 0 7px;
+  color: #262626;
+  font-size: 30px;
+  font-weight: 750;
+}
+
+.section-heading p {
+  margin: 0;
+  color: #818181;
+  font-size: 13px;
+}
+
+/* Introduction */
+
+.club-intro-box {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 35px;
+  padding: 32px;
+  background: #fff;
+  border: 1px solid #e9ebef;
+  border-radius: 7px;
+}
+
+.club-intro-main p {
+  margin: 0;
+  color: #62676e;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.club-info-list {
+  border-left: 1px solid #e8e8e8;
+  padding-left: 28px;
+}
+
+.club-info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 11px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.club-info-item:first-child {
+  padding-top: 0;
+}
+
+.club-info-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.club-info-item span {
+  color: #858585;
+  font-size: 12px;
+}
+
+.club-info-item strong {
+  color: #30343a;
+  font-size: 12px;
+  text-align: right;
+}
+
+/* Statistics */
+
+.club-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.club-stat-card {
+  min-height: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 10px;
+  background: #fff;
+  border: 1px solid #e8e9ed;
+  border-radius: 6px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.club-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+}
+
+.club-stat-card strong {
+  color: #262626;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.club-stat-card span {
+  margin-top: 7px;
+  color: #343a40;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.club-stat-card small {
+  margin-top: 4px;
+  color: #898989;
+  font-size: 11px;
+}
+
+.club-stat-card.highlight-stat {
+  background: #262626;
+  border-color: #262626;
+}
+
+.club-stat-card.highlight-stat strong,
+.club-stat-card.highlight-stat span {
+  color: #fff;
+}
+
+.club-stat-card.highlight-stat small {
+  color: #c5c5c5;
+}
+
+/* Trophies */
+
+.trophies-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+.trophy-card {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  min-height: 115px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e8e9ed;
+  border-radius: 6px;
+}
+
+.trophy-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #f0f1f3;
+  border-radius: 50%;
+  font-size: 23px;
+}
+
+.trophy-card h3 {
+  margin: 0 0 5px;
+  color: #353535;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.trophy-card strong {
+  color: #777;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Ranking */
+
+.club-ranking-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 28px 32px;
+  background: #262626;
+  border-radius: 7px;
+  color: #fff;
+}
+
+.ranking-position,
+.ranking-points {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.ranking-position span,
+.ranking-points span {
+  color: #bfc3c8;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.ranking-position strong {
+  color: #fff;
+  font-size: 37px;
+  font-weight: 800;
+}
+
+.ranking-club {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.ranking-club img {
+  width: 55px;
+  height: 55px;
+  padding: 7px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 5px;
+}
+
+.ranking-club h3 {
+  margin: 0 0 5px;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.ranking-club p {
+  margin: 0;
+  color: #bfc3c8;
+  font-size: 12px;
+}
+
+.ranking-points {
+  align-items: flex-end;
+}
+
+.ranking-points strong {
+  color: #fff;
+  font-size: 37px;
+  font-weight: 800;
+}
+
+.ranking-note {
+  margin-top: 13px;
+  color: #858585;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.club-detail-bottom-link {
+  text-align: center;
+}
+
+.club-detail-bottom-link a {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #262626;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.club-detail-bottom-link a:hover {
+  background: #444;
+}
+
+/* Not Found */
+
+.club-not-found {
+  min-height: 55vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.club-not-found h2 {
+  color: #262626;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.club-not-found p {
+  color: #777;
+  font-size: 14px;
+}
+
+.club-not-found a {
+  color: #262626;
+  font-weight: 700;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+  .club-hero {
+    min-height: 390px;
+  }
+
+  .club-hero-content {
+    padding-top: 30px;
+    padding-bottom: 40px;
+  }
+
+  .back-to-clubs {
+    margin-bottom: 35px;
+  }
+
+  .club-hero-info {
+    align-items: flex-start;
+    gap: 17px;
+  }
+
+  .club-hero-logo {
+    width: 82px;
+    height: 82px;
+    padding: 10px;
+  }
+
+  .club-hero-text h1 {
+    font-size: 27px;
+  }
+
+  .club-hero-text > p {
+    font-size: 13px;
+  }
+
+  .club-hero-meta {
+    gap: 8px;
+    font-size: 10px;
+  }
+
+  .club-detail-content {
+    padding-top: 50px;
+    padding-bottom: 55px;
+  }
+
+  .club-detail-section {
+    margin-bottom: 55px;
+  }
+
+  .section-heading h2 {
+    font-size: 25px;
+  }
+
+  .club-intro-box {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 22px;
+  }
+
+  .club-info-list {
+    border-left: 0;
+    border-top: 1px solid #e8e8e8;
+    padding: 15px 0 0;
+  }
+
+  .club-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .club-stat-card {
+    min-height: 115px;
+  }
+
+  .club-stat-card strong {
+    font-size: 26px;
+  }
+
+  .trophies-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .club-ranking-card {
+    gap: 12px;
+    padding: 20px 15px;
+  }
+
+  .ranking-position strong,
+  .ranking-points strong {
+    font-size: 27px;
+  }
+
+  .ranking-club {
+    gap: 8px;
+  }
+
+  .ranking-club img {
+    width: 39px;
+    height: 39px;
+  }
+
+  .ranking-club h3 {
+    font-size: 12px;
+  }
+
+  .ranking-club p {
+    font-size: 10px;
+  }
+
+  .ranking-position span,
+  .ranking-points span {
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 380px) {
+  .club-hero-info {
+    flex-direction: column;
+  }
+
+  .club-hero-logo {
+    width: 70px;
+    height: 70px;
+  }
+
+  .club-ranking-card {
+    flex-wrap: wrap;
+  }
+
+  .ranking-points {
+    margin-left: auto;
+  }
+}
+
+/* =================================
+   CLUB DETAIL PAGE - VISUAL IMPROVEMENT
+================================= */
+
+.club-detail-page {
+  background: var(--color-body);
+  color: var(--color-buttons-icons-text);
+}
+
+/* HERO SECTION */
+.club-hero {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  background-color: #262626;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.club-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(20, 25, 32, 0.94) 0%,
+    rgba(30, 36, 45, 0.82) 55%,
+    rgba(30, 36, 45, 0.55) 100%
+  );
+}
+
+.club-hero-content {
+  position: relative;
+  z-index: 2;
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+
+.back-to-clubs {
+  display: inline-block;
+  color: #ffffff;
+  opacity: 0.85;
+  text-decoration: none;
+  margin-bottom: 55px;
+  transition: 0.3s ease;
+}
+
+.back-to-clubs:hover {
+  color: var(--color-primary);
+  opacity: 1;
+}
+
+.club-hero h1,
+#club-name {
+  color: #ffffff;
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin: 12px 0 20px;
+}
+
+.club-hero p,
+.club-hero span {
+  color: #e1e8f0;
+}
+
+.club-hero img {
+  width: 125px;
+  height: 125px;
+  object-fit: contain;
+  padding: 15px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.club-hero a:not(.back-to-clubs) {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* MAIN CONTENT */
+.club-detail-content {
+  background: var(--color-body);
+  padding-top: 65px;
+  padding-bottom: 70px;
+}
+
+.club-detail-section {
+  margin-bottom: 75px;
+}
+
+.section-heading {
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  color: var(--color-buttons-icons-text);
+  font-size: 28px;
+  font-weight: 750;
+  margin-top: 10px;
+}
+
+.section-heading span,
+.section-heading p {
+  color: #718096;
+}
+
+/* INTRODUCTION CARD */
+#club-introduction {
+  color: #4b5563;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.club-detail-content .club-intro-box,
+.club-detail-content .club-introduction-box {
+  background: #ffffff;
+  border: 1px solid #e1e8f0;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 5px 20px rgba(30, 40, 55, 0.04);
+}
+
+/* INTRODUCTION DETAILS */
+#info-founded,
+#info-location,
+#info-stadium {
+  color: var(--color-buttons-icons-text);
+  font-weight: 700;
+}
+
+/* STATISTICS */
+.club-stat-card,
+.stat-card {
+  background: #ffffff;
+  border: 1px solid #e1e8f0;
+  border-radius: 12px;
+  padding: 25px 18px;
+  text-align: center;
+  box-shadow: 0 5px 18px rgba(30, 40, 55, 0.04);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.club-stat-card:hover,
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(30, 40, 55, 0.09);
+}
+
+.club-stat-card h3,
+.stat-card h3 {
+  color: var(--color-buttons-icons-text);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.club-stat-card p,
+.stat-card p {
+  color: #718096;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* TROPHIES */
+.trophy-card {
+  background: #ffffff;
+  border: 1px solid #e1e8f0;
+  border-radius: 12px;
+  padding: 25px;
+  transition: 0.25s ease;
+}
+
+.trophy-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+}
+
+.trophy-card h3,
+.trophy-card h4 {
+  color: var(--color-buttons-icons-text);
+  font-weight: 700;
+}
+
+.trophy-card p {
+  color: #718096;
+}
+
+/* LEAGUE RANKING */
+.club-ranking-card {
+  background: #262626;
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 30px;
+}
+
+.club-ranking-card h3,
+.club-ranking-card p,
+.club-ranking-card span {
+  color: #ffffff;
+}
+
+/* GENERAL TEXT */
+.club-detail-content p {
+  line-height: 1.8;
+}
+
+.club-detail-content a {
+  transition: 0.2s ease;
+}
+
+/* RESPONSIVE */
+@media (max-width: 767px) {
+  .club-hero {
+    min-height: 400px;
+  }
+
+  .club-hero-content {
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .back-to-clubs {
+    margin-bottom: 35px;
+  }
+
+  .club-hero img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .club-detail-content {
+    padding-top: 40px;
+  }
+
+  .club-detail-section {
+    margin-bottom: 50px;
+  }
+
+  .section-heading h2 {
+    font-size: 24px;
+  }
+
+  .club-detail-content .club-intro-box,
+  .club-detail-content .club-introduction-box {
+    padding: 20px;
+  }
+}

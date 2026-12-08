@@ -1248,3 +1248,64 @@ body {
   background-color: #262626;
   color: #fff;
 }
+/* =================================
+   CLICKABLE NEWS CARDS - LINK STYLE
+================================= */
+
+.news-card-link,
+.news-card-link:visited,
+.news-card-link:hover,
+.news-card-link:active {
+  display: block;
+  color: inherit;
+  text-decoration: none !important;
+  outline: none;
+}
+
+/* Trending News */
+.trending-card.news-card-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.trending-card.news-card-link:hover {
+  transform: translateY(-2px);
+}
+
+.trending-card.news-card-link:hover h3 {
+  color: #64748b;
+}
+
+/* Recent News List */
+.recent-news-item.news-card-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: opacity 0.25s ease;
+}
+
+.recent-news-item.news-card-link:hover {
+  opacity: 0.75;
+}
+
+/* Featured Recent News */
+.recent-news-content > div > a.news-card-link {
+  display: block;
+}
+
+.recent-news-content > div > a.news-card-link:hover {
+  opacity: 0.9;
+}
+
+/* Remove underline from all nested text */
+.news-card-link h2,
+.news-card-link h3,
+.news-card-link h4,
+.news-card-link p,
+.news-card-link span {
+  text-decoration: none !important;
+}
