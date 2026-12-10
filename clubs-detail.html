@@ -12,10 +12,11 @@
 
     <link rel="stylesheet" href="style/style.css" />
     <link rel="stylesheet" href="style/clubs-detail.css" />
+    <link rel="stylesheet" href="style/site-pages.css" />
   </head>
 
   <body>
-    <!-- Header -->
+    <!-- Navbar -->
     <div class="navbar navbar-expand-xl header">
       <div class="container-fluid">
         <a class="navbar-brand" href="index.html">
@@ -64,9 +65,9 @@
         </div>
       </div>
     </div>
-    <!--main club-detail-page-container-->
-    <div class="club-detail-page">
-      <!-- Hero Section -->
+
+    <main class="club-detail-page">
+      <!-- Hero -->
       <section class="club-hero">
         <div class="club-hero-overlay"></div>
 
@@ -122,16 +123,19 @@
             <div class="club-info-list">
               <div class="club-info-item">
                 <span>Founded</span>
-                <strong id="info-founded">1880</strong>
+                <strong id="info-founded"></strong>
               </div>
+
               <div class="club-info-item">
                 <span>Location</span>
-                <strong id="info-location">Manchester, England</strong>
+                <strong id="info-location"></strong>
               </div>
+
               <div class="club-info-item">
                 <span>Home Stadium</span>
-                <strong id="info-stadium">Etihad Stadium</strong>
+                <strong id="info-stadium"></strong>
               </div>
+
               <div class="club-info-item">
                 <span>Competition</span>
                 <strong>Premier League</strong>
@@ -140,80 +144,44 @@
           </div>
         </section>
 
-        <!-- Statistics -->
+        <!-- Season Performance -->
         <section class="club-detail-section">
           <div class="section-heading">
             <span>02 — CLUB STATISTICS</span>
             <h2>Season Performance</h2>
-            <p>League statistics from the ranking table.</p>
+            <p>Explore detailed league statistics for this club.</p>
           </div>
 
-          <div class="club-stats-grid">
-            <div class="club-stat-card">
-              <strong id="stat-gp">38</strong>
-              <span>GP</span>
-              <small>Games Played</small>
-            </div>
-
-            <div class="club-stat-card">
-              <strong id="stat-wins">29</strong>
-              <span>W</span>
-              <small>Wins</small>
-            </div>
-
-            <div class="club-stat-card">
-              <strong id="stat-draws">6</strong>
-              <span>D</span>
-              <small>Draws</small>
-            </div>
-
-            <div class="club-stat-card">
-              <strong id="stat-losses">3</strong>
-              <span>L</span>
-              <small>Losses</small>
-            </div>
-
-            <div class="club-stat-card">
-              <strong id="stat-for">99</strong>
-              <span>F</span>
-              <small>Goals For</small>
-            </div>
-
-            <div class="club-stat-card">
-              <strong id="stat-against">26</strong>
-              <span>A</span>
-              <small>Goals Against</small>
-            </div>
-
-            <div class="club-stat-card highlight-stat">
-              <strong id="stat-gd">+73</strong>
-              <span>GD</span>
-              <small>Goal Difference</small>
-            </div>
-
-            <div class="club-stat-card highlight-stat">
-              <strong id="stat-points">93</strong>
-              <span>PTS</span>
-              <small>Points</small>
-            </div>
-          </div>
+          <div
+            class="accordion club-premium-accordion"
+            id="seasonAccordion"
+          ></div>
         </section>
 
-        <!-- Trophies -->
+        <!-- Honours -->
         <section class="club-detail-section">
           <div class="section-heading">
             <span>03 — TROPHIES & ACHIEVEMENTS</span>
             <h2>Honours & Achievements</h2>
-            <p>A selection of the club's major honours.</p>
+            <p>Explore the club's history across major competitions.</p>
           </div>
 
-          <div class="trophies-grid" id="trophies-container"></div>
+          <div
+            class="accordion club-premium-accordion"
+            id="honoursAccordion"
+          ></div>
+
+          <p class="honours-disclaimer">
+            Historical honours are based on the clubs' recorded men's first-team
+            competition history. Competition names and formats have changed over
+            time.
+          </p>
         </section>
 
         <!-- Ranking -->
         <section class="club-detail-section ranking-detail-section">
           <div class="section-heading">
-            <span>04 — CURRENT RANKING</span>
+            <span>04 — SAMPLE RANKING</span>
             <h2>League Position</h2>
           </div>
 
@@ -238,8 +206,8 @@
           </div>
 
           <p class="ranking-note">
-            Note: These figures are based on the sample ranking table currently
-            used on this website. They are not live league standings.
+            Note: These figures are sample data currently used on this website.
+            They are not live league standings.
           </p>
         </section>
 
@@ -247,9 +215,9 @@
           <a href="clubs.html">← Explore All Clubs</a>
         </div>
       </section>
-    </div>
+    </main>
 
-    <!-- Newsletter Section -->
+    <!-- Newsletter -->
     <div class="newsletter-section container">
       <div class="newsletter-banner row g-0 align-items-center">
         <div class="newsletter-content col-12 col-lg-6">
@@ -261,7 +229,7 @@
           <form class="newsletter-form">
             <input
               type="email"
-              placeholder="shovon.khan0099@gmail.com"
+              placeholder="Enter your email address"
               aria-label="Email address"
               required
             />
@@ -274,7 +242,7 @@
           <img
             class="newsletter-player"
             src="images/american-football-player-posing-with-ball-white 1.png"
-            alt="American football player preparing to throw"
+            alt="American football player"
           />
         </div>
       </div>
@@ -282,6 +250,12 @@
       <div
         class="newsletter-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-4"
       >
+        <nav class="site-footer-links" aria-label="Footer">
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+        </nav>
+
         <div class="social-links">
           <a href="#" aria-label="Facebook" class="social-icon">
             <span class="facebook-icon">f</span>
@@ -319,12 +293,13 @@
       </div>
     </div>
 
-    <script src="js/clubs-detail.js"></script>
-
+    <!-- Bootstrap must load before custom JavaScript -->
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
       crossorigin="anonymous"
     ></script>
+
+    <script src="js/clubs-detail.js"></script>
   </body>
 </html>

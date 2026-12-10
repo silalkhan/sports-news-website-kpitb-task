@@ -1,3 +1,4 @@
+@import url("./fonts.css");
 :root {
   --color-primary: #b8c2ce;
   --color-secondary: #e1e8f0;
@@ -13,7 +14,7 @@
 body {
   margin: 0;
   background-color: var(--color-body);
-  font-family: Arial, sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 
 /* HEADER */
@@ -739,6 +740,9 @@ body {
   height: 300px;
   overflow: hidden;
   border-radius: 8px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .recent-featured-card > img {
@@ -747,6 +751,22 @@ body {
   height: 100%;
   object-fit: cover;
   border-radius: 8px;
+  transition: transform 0.35s ease;
+}
+
+.recent-news-content > div > a.news-card-link:hover .recent-featured-card,
+.recent-news-content > div > a.news-card-link:focus-visible .recent-featured-card {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(38, 38, 38, 0.12);
+}
+
+.recent-news-content > div > a.news-card-link:hover .recent-featured-card > img,
+.recent-news-content
+  > div
+  > a.news-card-link:focus-visible
+  .recent-featured-card
+  > img {
+  transform: scale(1.04);
 }
 
 .recent-featured-overlay {
@@ -797,6 +817,9 @@ body {
   align-items: center;
   gap: 12px;
   min-width: 0;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
 }
 
 .recent-news-item img {
@@ -842,9 +865,11 @@ body {
 
 .clubs-ranking-table {
   max-width: 100%;
+  height: 300px;
   min-height: 300px;
-  padding: 12px;
+  padding: 8px 12px;
   overflow-x: auto;
+  overflow-y: hidden;
   background-color: var(--color-secondary);
   border-radius: 8px;
 }
@@ -879,6 +904,28 @@ body {
 
 .clubs-ranking-table tbody tr:last-child td {
   border-bottom: none;
+}
+
+.clickable-club-row {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.clickable-club-row:hover,
+.clickable-club-row:focus-within {
+  background-color: rgba(255, 255, 255, 0.55);
+}
+
+.club-detail-link {
+  color: inherit;
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+.club-detail-link:hover,
+.club-detail-link:focus-visible {
+  color: #262626;
+  text-decoration: underline;
 }
 
 .clubs-ranking-table .club-name {

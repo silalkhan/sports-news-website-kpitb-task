@@ -15,6 +15,7 @@
     />
     <link rel="stylesheet" href="style/news.css" />
     <link rel="stylesheet" href="style/news-detail.css" />
+    <link rel="stylesheet" href="style/site-pages.css" />
   </head>
 
   <body>
@@ -67,183 +68,133 @@
       </div>
     </div>
 
-    <main class="article-detail-section py-5">
-      <div class="container">
-        <div class="row g-4 align-items-start">
-          <div class="col-12 col-lg-8 article-main-column">
-            <div class="article-heading">
-              <span id="article-source" class="article-source">
-                TRENDING NEWS
+    <main class="article-detail-section">
+      <div class="container article-detail-container">
+        <a href="news.html" class="back-to-news">
+          <i class="bi bi-arrow-left" aria-hidden="true"></i>
+          <span>All News</span>
+        </a>
+
+        <header class="article-heading">
+          <span id="article-source" class="article-source">TRENDING NEWS</span>
+
+          <div class="article-meta">
+            <span id="article-category">HORSE RACING</span>
+            <span class="meta-dot" aria-hidden="true">•</span>
+            <time id="article-date" datetime="2026-06-10">June 10, 2026</time>
+          </div>
+
+          <h1 id="article-title">
+            6-Year-Old Horse Dies at Belmont Park After Race Injury
+          </h1>
+
+          <div class="article-author-meta">
+            <span class="article-author-avatar" aria-hidden="true">SN</span>
+            <div class="author-details">
+              <span class="author-name">
+                By <span id="article-author">Sports News Team</span>
               </span>
-
-              <div class="article-meta">
-                <span id="article-category">HORSE RACING</span>
-                <span class="meta-dot">•</span>
-                <span id="article-date">JUNE 10, 2026</span>
-              </div>
-
-              <h1 id="article-title">
-                6-Year-Old Horse Dies at Belmont Park After Race Injury
-              </h1>
-
-              <p class="article-author">By Sports News Team</p>
+              <span id="article-role" class="author-role">News Desk</span>
             </div>
+            <span class="meta-divider" aria-hidden="true"></span>
+            <span id="article-reading-time" class="reading-time">2 min read</span>
+          </div>
+        </header>
 
-            <div class="article-main-image">
+        <div class="row g-4 g-xl-5 align-items-start article-detail-layout">
+          <article class="col-12 col-lg-8 article-main-column">
+            <figure class="article-main-image">
               <img
                 id="article-image"
                 src="images/race-hose 1.png"
-                class="img-fluid w-100"
-                alt="Sports news article image"
+                alt="Racehorses competing on a track"
               />
-            </div>
+            </figure>
 
-            <article class="article-content">
-              <h2>Article Overview</h2>
+            <div class="article-content">
+              <h2 id="article-section-title">Article Overview</h2>
 
               <div id="article-body">
-                <p>
-                  The sports world continues to follow important developments
-                  and stories from different competitions. This report brings
-                  readers the latest information about the event.
+                <p class="article-lead">
+                  A horse racing story has drawn attention from the sports
+                  community following an incident at Belmont Park. The news has
+                  raised concern among racing fans and those who follow the
+                  sport.
                 </p>
-
                 <p>
-                  Follow Sports News for updates, highlights and important
-                  developments from the world of sports.
+                  Horse racing events require careful attention to the safety
+                  and well-being of the animals. Updates about the incident and
+                  any official findings remain important for the racing
+                  community.
+                </p>
+                <p>
+                  Stay connected with Sports News for further updates and the
+                  latest developments from the world of horse racing.
                 </p>
               </div>
-            </article>
+            </div>
 
             <div class="article-engagement">
-              <button type="button" class="engagement-button" id="like-button">
-                <i class="bi bi-heart"></i>
+              <button
+                type="button"
+                class="engagement-button"
+                id="like-button"
+                aria-pressed="false"
+              >
+                <i class="bi bi-heart" aria-hidden="true"></i>
                 <span id="like-count">120</span> Likes
               </button>
 
               <a href="#comments-section" class="engagement-button">
-                <i class="bi bi-chat"></i>
+                <i class="bi bi-chat" aria-hidden="true"></i>
                 <span id="comment-count">35</span> Comments
               </a>
             </div>
+          </article>
 
-            <section class="comments-section" id="comments-section">
-              <h2>Comments</h2>
-
-              <form id="comment-form" class="comment-form">
-                <textarea
-                  id="comment-input"
-                  class="form-control"
-                  placeholder="Write your comment..."
-                  rows="3"
-                  required
-                ></textarea>
-
-                <button type="submit" class="comment-submit-button">
-                  Post Comment
-                </button>
-              </form>
-
-              <div id="comments-list" class="comments-list"></div>
-            </section>
-          </div>
-
-          <aside class="col-12 col-lg-4 recent-news-sidebar">
-            <h2 class="sidebar-title">Recent News</h2>
-
-            <div class="sidebar-news-list">
-              <a href="news-detail.html?id=taekwondo" class="sidebar-news-card">
-                <img
-                  src="images/recent-new/karate-fighters 1.png"
-                  alt="Taekwondo"
-                />
-                <div class="sidebar-news-info">
-                  <span>TAEKWONDO</span>
-                  <h3>Baku 2023 World Taekwondo Championships</h3>
-                </div>
-              </a>
-
-              <a href="news-detail.html?id=sports" class="sidebar-news-card">
-                <img src="images/recent-new/Image-polar.png" alt="Sports" />
-                <div class="sidebar-news-info">
-                  <span>SPORTS</span>
-                  <h3>Latest Updates from the World of Sports</h3>
-                </div>
-              </a>
-
-              <a href="news-detail.html?id=golf" class="sidebar-news-card">
-                <img src="images/recent-new/Image-goft.png" alt="Golf" />
-                <div class="sidebar-news-info">
-                  <span>GOLF</span>
-                  <h3>Latest Golf News and Updates</h3>
-                </div>
-              </a>
-
-              <a href="news-detail.html?id=cricket" class="sidebar-news-card">
-                <img src="images/recent-new/Image-cricket.png" alt="Cricket" />
-                <div class="sidebar-news-info">
-                  <span>CRICKET</span>
-                  <h3>Latest Cricket News and Updates</h3>
-                </div>
-              </a>
+          <aside class="col-12 col-lg-4">
+            <div class="recent-news-sidebar">
+              <h2 class="sidebar-title">Recent News</h2>
+              <div id="recent-news-list" class="sidebar-news-list"></div>
             </div>
           </aside>
         </div>
 
+        <section class="comments-section" id="comments-section">
+          <h2>Comments</h2>
+
+          <form id="comment-form" class="comment-form">
+            <label class="visually-hidden" for="comment-input">
+              Write a comment
+            </label>
+            <textarea
+              id="comment-input"
+              class="form-control"
+              placeholder="Write your comment..."
+              rows="3"
+              required
+            ></textarea>
+
+            <button type="submit" class="comment-submit-button">
+              Post Comment
+            </button>
+          </form>
+
+          <div id="comments-list" class="comments-list"></div>
+        </section>
+
         <section class="related-news-section">
-          <div class="section-heading">
+          <div class="related-heading">
             <h2>Related News</h2>
             <a href="news.html">
-              View All News <i class="bi bi-arrow-right"></i>
+              View All News <i class="bi bi-arrow-right" aria-hidden="true"></i>
             </a>
           </div>
 
           <div
             class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"
             id="related-news-list"
-          >
-            <div class="col">
-              <a href="news-detail.html?id=taekwondo" class="related-news-card">
-                <img
-                  src="images/recent-new/karate-fighters 1.png"
-                  class="img-fluid w-100"
-                  alt="Taekwondo"
-                />
-                <div class="related-news-info">
-                  <span>TAEKWONDO</span>
-                  <h3>Baku 2023 World Taekwondo Championships</h3>
-                </div>
-              </a>
-            </div>
-
-            <div class="col">
-              <a href="news-detail.html?id=sports" class="related-news-card">
-                <img
-                  src="images/recent-new/Image-polar.png"
-                  class="img-fluid w-100"
-                  alt="Sports"
-                />
-                <div class="related-news-info">
-                  <span>SPORTS</span>
-                  <h3>Latest Updates from the World of Sports</h3>
-                </div>
-              </a>
-            </div>
-
-            <div class="col">
-              <a href="news-detail.html?id=cricket" class="related-news-card">
-                <img
-                  src="images/recent-new/Image-cricket.png"
-                  class="img-fluid w-100"
-                  alt="Cricket"
-                />
-                <div class="related-news-info">
-                  <span>CRICKET</span>
-                  <h3>Latest Cricket News and Updates</h3>
-                </div>
-              </a>
-            </div>
-          </div>
+          ></div>
         </section>
       </div>
     </main>
@@ -280,6 +231,12 @@
       <div
         class="newsletter-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-4"
       >
+        <nav class="site-footer-links" aria-label="Footer">
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+        </nav>
+
         <div class="social-links">
           <a href="#" aria-label="Facebook" class="social-icon">
             <span class="facebook-icon">f</span>
